@@ -1,0 +1,4 @@
+bin/ffmpeg.exe: công cụ xử lý/chuyển đổi video, audio, cắt ghép, nén, đổi định dạng.
+bin/ffplay.exe: trình phát video/audio đơn giản.
+bin/ffprobe.exe: xem thông tin file media như codec, bitrate, duration, resolution.
+đây là bộ công cụ dòng lệnh để làm việc với video/audio. Ví dụ dùng để đổi .mov sang .mp4, tách âm thanh, nén video, cắt video, v.v.
