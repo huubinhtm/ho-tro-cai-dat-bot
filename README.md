@@ -5,6 +5,7 @@ Bộ file này dùng để hỗ trợ cài đặt môi trường chạy bot trê
 ## Nội dung
 
 - `node-v20.18.0-x64.msi`: bộ cài Node.js cho Windows.
+- `xampp-windows-x64-8.2.12-0-VS16-installer.exe`: bộ cài XAMPP cho Windows.
 - `FFmpeg full build cho Windows/`: bộ FFmpeg đầy đủ, gồm `ffmpeg.exe`, `ffprobe.exe`, `ffplay.exe`.
 
 ## Cách tải về
@@ -46,6 +47,16 @@ Nếu cần chạy trực tiếp, mở PowerShell trong thư mục `bin` rồi k
 .\ffmpeg.exe -version
 ```
 
+### 3. Cài XAMPP
+
+Mở file:
+
+```text
+xampp-windows-x64-8.2.12-0-VS16-installer.exe
+```
+
+Sau đó bấm Next theo trình cài đặt.
+
 ## Ghi chú
 
-Repo này có dùng Git LFS vì các file FFmpeg có dung lượng lớn hơn giới hạn mặc định của GitHub.
+Các file đã được tải lên đầy đủ. Repo sử dụng Git LFS để lưu các file cài đặt dung lượng lớn.
