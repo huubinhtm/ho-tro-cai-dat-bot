@@ -1,51 +1,51 @@
-# Ho tro cai dat Bot
+# Hỗ trợ cài đặt Bot
 
-Bo file nay dung de ho tro cai dat moi truong chay bot tren Windows.
+Bộ file này dùng để hỗ trợ cài đặt môi trường chạy bot trên Windows.
 
-## Noi dung
+## Nội dung
 
-- `node-v20.18.0-x64.msi`: bo cai Node.js cho Windows.
-- `FFmpeg full build cho Windows/`: bo FFmpeg day du, gom `ffmpeg.exe`, `ffprobe.exe`, `ffplay.exe`.
+- `node-v20.18.0-x64.msi`: bộ cài Node.js cho Windows.
+- `FFmpeg full build cho Windows/`: bộ FFmpeg đầy đủ, gồm `ffmpeg.exe`, `ffprobe.exe`, `ffplay.exe`.
 
-## Cach tai ve
+## Cách tải về
 
-1. Bam nut **Code** mau xanh tren GitHub.
-2. Chon **Download ZIP**.
-3. Giai nen file ZIP vua tai ve.
+1. Bấm nút **Code** màu xanh trên GitHub.
+2. Chọn **Download ZIP**.
+3. Giải nén file ZIP vừa tải về.
 
-## Cach cai dat
+## Cách cài đặt
 
-### 1. Cai Node.js
+### 1. Cài Node.js
 
-Mo file:
+Mở file:
 
 ```text
 node-v20.18.0-x64.msi
 ```
 
-Sau do bam Next theo trinh cai dat.
+Sau đó bấm Next theo trình cài đặt.
 
-Kiem tra Node.js da cai thanh cong:
+Kiểm tra Node.js đã cài thành công:
 
 ```powershell
 node -v
 npm -v
 ```
 
-### 2. Su dung FFmpeg
+### 2. Sử dụng FFmpeg
 
-File FFmpeg nam trong thu muc:
+File FFmpeg nằm trong thư mục:
 
 ```text
 FFmpeg full build cho Windows/bin
 ```
 
-Neu can chay truc tiep, mo PowerShell trong thu muc `bin` roi kiem tra:
+Nếu cần chạy trực tiếp, mở PowerShell trong thư mục `bin` rồi kiểm tra:
 
 ```powershell
 .\ffmpeg.exe -version
 ```
 
-## Ghi chu
+## Ghi chú
 
-Repo nay co dung Git LFS vi cac file FFmpeg co dung luong lon hon gioi han mac dinh cua GitHub.
+Repo này có dùng Git LFS vì các file FFmpeg có dung lượng lớn hơn giới hạn mặc định của GitHub.
